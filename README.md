@@ -277,3 +277,15 @@ DELETE FROM sessions WHERE created_at < unixepoch() - 7200;
 ```
 
 在 Cloudflare D1 console 或 `wrangler d1 execute` 執行。
+
+---
+
+## 授權
+
+Copyright (c) 2026 KUO SHU-HUI
+
+本專案採用[創用 CC 姓名標示-非商業性 4.0 國際](https://creativecommons.org/licenses/by-nc/4.0/)（CC BY-NC 4.0）授權，並附加「教育單位額外許可」，完整條款見 [`LICENSE`](./LICENSE)。
+
+- **可以**：自由使用、重製、修改、部署本專案，但須標示原作者與出處
+- **不可以**：用於商業目的，例如販售本專案或其改作版本，或作為付費產品、付費代管服務提供給他人
+- **學校等教育單位**：學校、大學、學院及其系所與學生組織，可自由將本專案用於自身的教學、展覽與行政事務，即使單位收取學費或其他費用也不受非商業條款限制（仍須標示出處，且不得販售或轉為付費服務）
